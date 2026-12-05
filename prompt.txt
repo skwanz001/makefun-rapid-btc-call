@@ -1,0 +1,4 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: u-anii-rapid-btc-call-sprint-5befcdb8 — "Rapid BTC Call Sprint" (make.fun).
+Entry: satu baris call harga Bitcoin (maks 160 karakter) setelah jatuh di bawah $46.000, ditulis main.py (stdlib-only, Python 3.13) ke /output/entry.txt.
